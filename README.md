@@ -17,5 +17,5 @@ Open web browser to look at a simple php example at [http://localhost:8001](http
 Run mysql client:
 
 - `docker-compose exec db mysql -u root -p` 
-
+If you have some questions in this project, feel free to reach out.
 Enjoy !
